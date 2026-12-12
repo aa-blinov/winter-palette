@@ -4,7 +4,7 @@ Winter Palette has one model and three surfaces. The model is a palette object w
 
 ## The model
 
-`src/lib/palettes.js` owns the catalog and the math. `PALETTES` is six presets, each exactly Paper, Ink, Accent and Mist. Roles stay abstract on purpose: the preview mock decides what each role means visually (Paper is the ground, Ink is the text, Accent paints buttons and links, Mist is the inner card), and the exports just transcribe the values.
+`src/lib/palettes.js` owns the catalog and the math. `PALETTES` is twelve presets, each exactly Paper, Ink, Accent and Mist. Roles stay abstract on purpose: the preview mock decides what each role means visually (Paper is the ground, Ink is the text, Accent paints buttons and links, Mist is the inner card), and the exports just transcribe the values.
 
 Contrast is computed the WCAG way (`relativeLuminance` with sRGB linearization, ratio between the lighter and darker partner). It drives three things: the AA badge for ink on paper, the per-role "vs paper" figures in the editor rows, and `bestTextOn`, which picks black or white labels for filled swatches and buttons by measured contrast instead of by guessing from the hue.
 

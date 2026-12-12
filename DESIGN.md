@@ -34,7 +34,7 @@ spacing:
 
 **Creative North Star: "A swatch book left open on the desk"**
 
-Winter Palette is a swatch book built from the owner's `@monos/ui` kit, in the gruvbox theme, dark by default with a persisted light mode, like its sibling projects. The page has two jobs: show six curated winter moods as big calm blocks of color, and prove each one instantly in a newsletter-style preview (heading, body text, button, card). The kit chrome stays quiet and monospace; the palette colors do the talking, because they are the product and they leave the page with the user.
+Winter Palette is a swatch book built from the owner's `@monos/ui` kit, in the gruvbox theme, dark by default with a persisted light mode, like its sibling projects. The page has two jobs: show twelve curated winter moods as big calm blocks of color, and prove each one instantly in a newsletter-style preview (heading, body text, button, card). The kit chrome stays quiet and monospace; the palette colors do the talking, because they are the product and they leave the page with the user.
 
 Key characteristics:
 
@@ -83,7 +83,7 @@ Hierarchy, real values:
 
 ## Layout
 
-A preset grid first (1/2/3 columns holding six palette cards), then the working area: preview panel flexible beside a 360px export column. Below the large breakpoint everything stacks: presets, preview, export. Each palette card is a name row over four tall swatches with hex codes beneath on a shared tabular baseline. The preview mock is a real miniature newsletter issue: eyebrow, headline, paragraph, primary button and link row, then an inner Mist card. Nothing scrolls horizontally at any width.
+A preset grid first (1/2/3 columns holding twelve palette cards), then the working area: preview panel flexible beside a 360px export column. Below the large breakpoint everything stacks: presets, preview, export. Each palette card is a name row over four tall swatches with hex codes beneath on a shared tabular baseline. The preview mock is a real miniature newsletter issue: eyebrow, headline, paragraph, primary button and link row, then an inner Mist card. Nothing scrolls horizontally at any width.
 
 ## Elevation & Depth
 

@@ -12,7 +12,7 @@ Newsletter writers, podcasters and other solo creators dressing a post, an episo
 
 ## Product Purpose
 
-Winter Palette pairs four winter hexes (Paper, Ink, Accent, Mist) into six ready moods and proves each one live in heading, card and button previews, so a creator can choose, tweak and post a palette without opening a design tool. Success is a palette copied into a real post within a minute, with readable contrast and no fifth color invented along the way.
+Winter Palette pairs four winter hexes (Paper, Ink, Accent, Mist) into twelve ready moods and proves each one live in heading, card and button previews, so a creator can choose, tweak and post a palette without opening a design tool. Success is a palette copied into a real post within a minute, with readable contrast and no fifth color invented along the way.
 
 ## Positioning
 
@@ -26,7 +26,7 @@ The creator opens the hosted page, clicks a mood that matches the post, nudges o
 
 Confirmed capabilities:
 
-- Six preset palettes (First Snow, Evergreen, Fireside, Midnight Aurora, Cranberry Frost, Sugarplum), each exactly Paper, Ink, Accent, Mist.
+- Twelve preset palettes (First Snow, Evergreen, Fireside, Midnight Aurora, Cranberry Frost, Sugarplum, Nordic Bakery, Alpine Dusk, Peppermint, Gingerbread Market, Ice Hotel, New Year Gold), each exactly Paper, Ink, Accent, Mist.
 - Click-to-copy hex from any preset swatch.
 - Live newsletter preview (eyebrow, serif headline, body, primary button, text link, inner card) repainted from the selected palette.
 - Per-role color editing via native color inputs, with live per-role contrast against paper and an overall AA badge for ink on paper.
@@ -44,7 +44,7 @@ Explicitly not built, and not to be assumed: accounts, saved custom palettes acr
 
 ## Brand Commitments
 
-The name Winter Palette in the top bar (`winter-palette`) with the descriptor "Winter Mood Palettes for Creators". The voice is plain and useful: buttons say "Download PNG card", not "Unwrap". The six preset names and their hexes are the public catalog; retuning one is a product change, because posts already copied will not match.
+The name Winter Palette in the top bar (`winter-palette`) with the descriptor "Winter Mood Palettes for Creators". The voice is plain and useful: buttons say "Download PNG card", not "Unwrap". The twelve preset names and their hexes are the public catalog; retuning one is a product change, because posts already copied will not match.
 
 ## Evidence on Hand
 
@@ -54,7 +54,7 @@ Not on hand, and not to be invented: download counts, testimonials, or claims th
 
 ## Product Principles
 
-1. **Post-ready beats endless choice.** Four roles, six moods, two exports: the tool ends in a copied artifact, not in another hour of tweaking.
+1. **Post-ready beats endless choice.** Four roles, twelve moods, two exports: the tool ends in a copied artifact, not in another hour of tweaking.
 2. **Preview in the real shapes.** Headings, buttons and cards, not abstract color theory. If it does not survive the mock, it does not ship.
 3. **Contrast is stated, not implied.** Ratios are printed next to the colors they judge, including when a tweak fails AA.
 4. **Built on the house kit.** Chrome comes from `@monos/ui`; palette colors stay user content and never leak into the page chrome.

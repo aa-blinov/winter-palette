@@ -4,6 +4,10 @@ All notable changes to Winter Palette. Versions are ordered newest first.
 
 ## [Unreleased]
 
+### Added
+
+- Six more curated palettes: Nordic Bakery, Alpine Dusk, Peppermint, Gingerbread Market, Ice Hotel and New Year Gold. The catalog is now twelve moods, every one still exactly four roles and still passing the ink-on-paper AA test.
+
 ## 0.1.0 (2026-12-12)
 
 ### Added

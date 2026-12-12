@@ -45,6 +45,42 @@ export const PALETTES = [
     mood: 'Ballet sweets at dusk',
     colors: { paper: '#F7EEF7', ink: '#3A2340', accent: '#9B6BC7', mist: '#E9DBF3' },
   },
+  {
+    id: 'nordic-bakery',
+    name: 'Nordic Bakery',
+    mood: 'Cinnamon buns by the window',
+    colors: { paper: '#FBF3EC', ink: '#3E2A23', accent: '#B45F36', mist: '#F1DFCE' },
+  },
+  {
+    id: 'alpine-dusk',
+    name: 'Alpine Dusk',
+    mood: 'Last light over the ridge',
+    colors: { paper: '#1B2233', ink: '#E6EAF2', accent: '#8FA3D9', mist: '#2C3852' },
+  },
+  {
+    id: 'peppermint',
+    name: 'Peppermint',
+    mood: 'Candy cane, fresh snow',
+    colors: { paper: '#F2FAF6', ink: '#173F33', accent: '#2FA97C', mist: '#D8EFE2' },
+  },
+  {
+    id: 'gingerbread-market',
+    name: 'Gingerbread Market',
+    mood: 'Spice stalls and fir branches',
+    colors: { paper: '#F7EFE3', ink: '#43291A', accent: '#D98E32', mist: '#EFDFC8' },
+  },
+  {
+    id: 'ice-hotel',
+    name: 'Ice Hotel',
+    mood: 'Carved ice, polar quiet',
+    colors: { paper: '#EFF7F9', ink: '#17333D', accent: '#3FA9C9', mist: '#D2E7EE' },
+  },
+  {
+    id: 'new-year-gold',
+    name: 'New Year Gold',
+    mood: 'Midnight, glass raised',
+    colors: { paper: '#191510', ink: '#F3E9D2', accent: '#D9A441', mist: '#2E2718' },
+  },
 ];
 
 export function normalizeHex(value) {

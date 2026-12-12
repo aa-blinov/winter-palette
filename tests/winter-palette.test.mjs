@@ -25,7 +25,7 @@ function check(name, fn) {
 }
 
 check('every preset carries exactly the four roles as valid hexes', () => {
-  assert.ok(PALETTES.length >= 5);
+  assert.equal(PALETTES.length, 12);
   for (const palette of PALETTES) {
     assert.deepEqual(Object.keys(palette.colors), ROLES.map((r) => r.id));
     for (const { id } of ROLES) {

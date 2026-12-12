@@ -1,6 +1,6 @@
 # Winter palette
 
-Six winter mood palettes for creators: four paired hexes each, shown live in heading, card and button previews, ready to copy, tweak and post.
+Twelve winter mood palettes for creators: four paired hexes each, shown live in heading, card and button previews, ready to copy, tweak and post.
 
 [![License](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 [![Live site](https://img.shields.io/badge/live_site-GitHub_Pages-blue)](https://aa-blinov.github.io/winter-palette/)
@@ -22,7 +22,7 @@ Then open the local URL Vite prints (usually http://localhost:5173). The product
 
 ## What it does
 
-- **Six curated winter moods.** First Snow, Evergreen, Fireside, Midnight Aurora, Cranberry Frost and Sugarplum. Each palette is exactly four roles: Paper, Ink, Accent and Mist.
+- **Twelve curated winter moods.** First Snow, Evergreen, Fireside, Midnight Aurora, Cranberry Frost, Sugarplum, Nordic Bakery, Alpine Dusk, Peppermint, Gingerbread Market, Ice Hotel and New Year Gold. Each palette is exactly four roles: Paper, Ink, Accent and Mist.
 - **Live UI previews.** Selecting a palette instantly repaints a newsletter-style mock: eyebrow, serif headline, body copy, a primary button and text link, and an inner card. What you see is what the hexes do.
 - **Copy by swatch.** Click any swatch on a preset card (or its editor row) to copy its hex code, with a toast confirming the value.
 - **Tweak before you ship.** Native color inputs per role edit the selected palette live; the preview, the CSS output and the PNG all follow, and the heading marks the palette as tweaked.
@@ -43,7 +43,7 @@ There is no config file; the palettes themselves are the configuration, in `src/
 | Option | Default | What it does |
 | --- | --- | --- |
 | Roles | Paper, Ink, Accent, Mist | The four hexes every palette carries, nothing more. |
-| Presets | 6 moods | First Snow, Evergreen, Fireside, Midnight Aurora, Cranberry Frost, Sugarplum. |
+| Presets | 12 moods | First Snow to New Year Gold; see What it does for the full list. |
 | CSS prefix | `winter` | Variable namespace in the copied CSS (`--winter-paper` and friends). |
 | PNG card | 1200x800 | Export size for the postable palette card. |
 

@@ -1,6 +1,6 @@
 # AGENTS.md — agent context for `winter-palette`
 
-Winter Palette is a mood palette tool for creators: six curated winter palettes of exactly four hexes (Paper, Ink, Accent, Mist), previewed live in a newsletter-style heading/card/button mock, tweakable per role, and exportable as CSS variables, plain text, or a 1200x800 PNG card ready to post.
+Winter Palette is a mood palette tool for creators: twelve curated winter palettes of exactly four hexes (Paper, Ink, Accent, Mist), previewed live in a newsletter-style heading/card/button mock, tweakable per role, and exportable as CSS variables, plain text, or a 1200x800 PNG card ready to post.
 
 ## Run / build / test
 
